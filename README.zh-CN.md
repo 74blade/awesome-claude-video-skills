@@ -12,8 +12,8 @@
 
 - 🥇 **想尽快出一条成片: [explainroo](https://github.com/vincentsch/explainroo)**  
   从需求到带声音的成片只用了 2 分钟，16 个里最快，而且看起来不像默认风格。
-- 🥈 **想要一个贯穿全片的创意: [onetake](https://github.com/feitangyuan/onetake)**  
-  一滴水不切镜地带出全部五句。想要画面更满的插画风，可以看 motion-video-kit，前提是你能等 22 分钟。
+- 🥈 **想要一个贯穿全片的创意: [motion-video-kit](https://github.com/echris6/motion-video-kit)**  
+  比其他的画面更丰富、更像插画，但要等约 22 分钟。（onetake 仅限非商用，已从本分叉中移除。）
 - 🥉 **想用 Remotion 做自己的设计: [skills](https://github.com/remotion-dev/skills)**  
   Remotion 官方的 skill：渲染稳定，4.5 分钟。不给方向时它做出的片子接近默认风格，所以设计方向要你自己给。
 
@@ -95,7 +95,6 @@
 | 9 | [motion-skills](https://github.com/iart-ai/motion-skills) | 610 | 4/4 | 5/5 | 有 | 有自己的样子 | 6.5 分钟 | [证据](https://agentskillshub.top/best-runs/video/iart-ai__motion-skills.html) |
 | 10 | [motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 174 | 4/4 | 5/5 | 有 | 接近不装 skill 的成片 | 7.0 分钟 | [证据](https://agentskillshub.top/best-runs/video/charlie947__motion-graphics-skills.html) |
 | 11 | [claude-motion-design](https://github.com/howseen-ai/claude-motion-design) | 408 | 4/4 | 5/5 | 有 | 有自己的样子 | 7.9 分钟 | [证据](https://agentskillshub.top/best-runs/video/howseen-ai__claude-motion-design.html) |
-| 12 | [onetake](https://github.com/feitangyuan/onetake) | 2,080 | 4/4 | 5/5 | 有 | 有自己的样子 | 8.5 分钟 | [证据](https://agentskillshub.top/best-runs/video/feitangyuan__onetake.html) |
 | 13 | [OpenMontage](https://github.com/calesthio/OpenMontage) | 64,239 | 4/4 | 5/5 | 无 | 有自己的样子 | 8.6 分钟 | [证据](https://agentskillshub.top/best-runs/video/calesthio__OpenMontage.html) |
 | 14 | [guizang-product-video-skill](https://github.com/op7418/guizang-product-video-skill) | 762 | 4/4 | 5/5 | 有 | 有自己的样子 | 8.6 分钟 | [证据](https://agentskillshub.top/best-runs/video/op7418__guizang-product-video-skill.html) |
 | 15 | [motion-video-kit](https://github.com/echris6/motion-video-kit) | 1,080 | 4/4 | 5/5 | 无 | 有自己的样子 | 21.8 分钟 | [证据](https://agentskillshub.top/best-runs/video/echris6__motion-video-kit.html) |
@@ -138,7 +137,6 @@ README 写明用这个模型做的项目。
 | [iart-ai/motion-skills](https://github.com/iart-ai/motion-skills) | 3.2k | 50 个开源 skill，教 AI 编程 agent 做动态图形、动画和视频，分 14 个安装包 | [SAFE](https://agentskillshub.top/skill/iart-ai/motion-skills/) |
 | [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | 3.0k | 面向 Claude Code 的 AI 原生视频制作工具包 | [SAFE](https://agentskillshub.top/skill/digitalsamba/agent-video-toolkit/) |
 | [vibe-motion/skills](https://github.com/vibe-motion/skills) | 2.9k | vibe motion 的 agent skills | [SAFE](https://agentskillshub.top/skill/vibe-motion/skills/) |
-| [voyager-so/vork](https://github.com/voyager-so/vork) | 2.7k | 面向 AI agent 的 3D、VFX 和动态图形引擎，使用 Rust 基于 Vulkan 和 Metal 编写，可在 GPU 上快速渲染。 | [SAFE](https://agentskillshub.top/skill/voyager-so/vork/) |
 | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | 1.7k | Claude skill 与 TypeScript 库，用于制作动画线稿 SVG 组件：可行走并作出反应的墨线人物，以及带昼夜循环的场景。 | [SAFE](https://agentskillshub.top/skill/JDhruv14/line-art-animation/) |
 | [GTAI-1/flow-mcp](https://github.com/GTAI-1/flow-mcp) | 1.4k | 在 Mac 或 Windows 上通过 Claude、Codex 或本地控制面板驱动 Google Flow，使用 Google AI 订阅额度而非按次付费的… | [SAFE](https://agentskillshub.top/skill/GTAI-1/flow-mcp/) |
 | [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) | 1.3k | Nano Banana 3原生RGBA分层将单图转60fps 2.5D视差视频，3D深度、自动补遮挡、无AI形变，Antigravity Agent Skill | [SAFE](https://agentskillshub.top/skill/maobao-ai/banana3-25d-parallax/) |
@@ -167,7 +165,6 @@ README 写明用这个模型做的项目。
 | [qualixar/brief2mp4](https://github.com/qualixar/brief2mp4) | 124 | 为 Claude Code 和 Codex 将文字转为动态图形：写下简介，生成检查过的 MP4。支持 2D 讲解、Shorts、数学、3D 产品和剪辑。mac… | [SAFE](https://agentskillshub.top/skill/qualixar/brief2mp4/) |
 | [8533502-dev/deepseek-opus-motion-skill](https://github.com/8533502-dev/deepseek-opus-motion-skill) | 111 | 让 DeepSeek 用和 Claude Opus 5.5 同样的提示词做出接近的 Remotion 动效视频 · A skill for Opus-parity motion design | [SAFE](https://agentskillshub.top/skill/8533502-dev/deepseek-opus-motion-skill/) |
 | [MakeMyClip/editor](https://github.com/MakeMyClip/editor) | 108 | Open-source AI video editor for Claude Code and any MCP client. Removes silence and repeated takes, edits by transcript with local whisper.cpp, adds… | [SAFE](https://agentskillshub.top/skill/MakeMyClip/editor/) |
-| [SerenaMugua/news-documentary-video-skill](https://github.com/SerenaMugua/news-documentary-video-skill) | 107 | AI编程Agent(Antigravity/Claude Code/Codex)的新闻纪录片代码视频Skill，含A/B-roll、复古剪报、数据图表与QA清单 | [SAFE](https://agentskillshub.top/skill/SerenaMugua/news-documentary-video-skill/) |
 | [OrenFang/orencut](https://github.com/OrenFang/orencut) | 104 | OrenCut：33 个可编辑的 Remotion 动效组件，含可视化预览和 Agent Skill。 | [SAFE](https://agentskillshub.top/skill/OrenFang/orencut/) |
 | [WoYun520/codefilm-studio](https://github.com/WoYun520/codefilm-studio) | 88 | 1 个统一的 AI Agent Skill 和 32 个纯代码 WebGL2 & Canvas 1080p60 商业影片风格包，无需 AI 视频积分 | [SAFE](https://agentskillshub.top/skill/WoYun520/codefilm-studio/) |
 | [kjagsadvisors/keeran.ai](https://github.com/kjagsadvisors/keeran.ai) | 86 | Keeran（Keeran Jagadesan，@keeran.ai）的免费 Claude Code skills，可制作视频销售函、引流资料、短视频和发布视… | [SAFE](https://agentskillshub.top/skill/kjagsadvisors/keeran.ai/) |
@@ -223,7 +220,6 @@ README 写明用这个模型做的项目。
 | [molkex/mcp-flow-google](https://github.com/molkex/mcp-flow-google) | 10 | Google Flow 的 MCP 服务器：在 Claude Code、Cursor 等客户端里用 Veo 生成视频、Nano Banana 生成图片 | [SAFE](https://agentskillshub.top/skill/molkex/mcp-flow-google/) |
 | [resemble-ai/remotion-resemble-skill](https://github.com/resemble-ai/remotion-resemble-skill) | 10 |  | [SAFE](https://agentskillshub.top/skill/resemble-ai/remotion-resemble-skill/) |
 | [AnmolChandiok/claude-after-effects-skill](https://github.com/AnmolChandiok/claude-after-effects-skill) | 9 | Claude skill：将代码视频转换为可编辑的 After Effects 项目，含实时文本、形状图层、预合成、关键帧摄像机和音频。 | [SAFE](https://agentskillshub.top/skill/AnmolChandiok/claude-after-effects-skill/) |
-| [FenomanSKY/Gainmotion](https://github.com/FenomanSKY/Gainmotion) | 9 | 面向 Claude Code 与多 agent AI 工作流的代码驱动动态图形 skills、可移植视频引擎及视觉 QA 手册编号合集。 | [SAFE](https://agentskillshub.top/skill/FenomanSKY/Gainmotion/) |
 | [Hmzbo/animation-skills](https://github.com/Hmzbo/animation-skills) | 9 | 面向AI编程agent的动画Skill仓库：Manim、Motion Canvas、Three.js、wgpu、Remotion、GSAP，代码渲染MP4动效 | [SAFE](https://agentskillshub.top/skill/Hmzbo/animation-skills/) |
 | [Shugar86/vids-studio](https://github.com/Shugar86/vids-studio) | 9 | 用 Codex 和 Claude Code 编辑 Google Vids 视频与系列；skill、本地 MCP 桥接、Chrome 扩展和共享监视器·RU/EN | [SAFE](https://agentskillshub.top/skill/Shugar86/vids-studio/) |
 | [VasiniDevi/motion-skills](https://github.com/VasiniDevi/motion-skills) | 9 | 给 AI agent 用的编程式动效设计 skills：用 Python 做动态图形、动态排版、数据可视化和幻灯片 | [SAFE](https://agentskillshub.top/skill/VasiniDevi/motion-skills/) |
@@ -273,7 +269,6 @@ README 写明用这个模型做的项目。
 
 | 仓库 | 星数 | 做什么 | 安全评级 |
 |---|---:|---|---|
-| [feitangyuan/onetake](https://github.com/feitangyuan/onetake) | 5.2k | 一镜到底的动效影片 skill:每个节拍由上一个自然生长,用于产品发布片和功能演示 | [SAFE](https://agentskillshub.top/skill/feitangyuan/onetake/) |
 | [Tejashmakwana/motionmaxxing](https://github.com/Tejashmakwana/motionmaxxing) | 2.3k | 用于提升动态设计效果的 agent skill，将 AI slop 视频处理成动态设计师制作的影片。 | [SAFE](https://agentskillshub.top/skill/Tejashmakwana/motionmaxxing/) |
 | [echris6/motion-video-kit](https://github.com/echris6/motion-video-kit) | 1.5k | 商业视频的 Claude Code skill 套件:独立评审循环、28 部发布片提炼的动效原则、音效设计和 Three.js 模式 | [SAFE](https://agentskillshub.top/skill/echris6/motion-video-kit/) |
 | [charlie947/motion-graphics-skills](https://github.com/charlie947/motion-graphics-skills) | 1.0k | 13 个发布级动效 Claude Code skill,每一帧都是代码,不用 AE 和视频生成模型 | [SAFE](https://agentskillshub.top/skill/charlie947/motion-graphics-skills/) |
@@ -300,7 +295,6 @@ README 写明用这个模型做的项目。
 | [useapi/muse-api](https://github.com/useapi/muse-api) | 100 | Meta Muse API（muse.ai）和托管MCP server，支持Claude Code、Cursor、VS Code，生成图片和带声音的10秒视频。 | [SAFE](https://agentskillshub.top/skill/useapi/muse-api/) |
 | [noamdorr/saas-product-demo-video](https://github.com/noamdorr/saas-product-demo-video) | 97 | 用于在 Remotion 中制作 20-45 秒 SaaS 产品演示视频的 skill，使用 Claude Code 构建，方法不依赖特定 LLM。 | [SAFE](https://agentskillshub.top/skill/noamdorr/saas-product-demo-video/) |
 | [Mort1d/motion-graphics-skills](https://github.com/Mort1d/motion-graphics-skills) | 94 | 用代码做展示级动态图形,每支视频配原创配乐的 agent skill | [SAFE](https://agentskillshub.top/skill/Mort1d/motion-graphics-skills/) |
-| [imMamdouhaboammar/motion-graphics-skills](https://github.com/imMamdouhaboammar/motion-graphics-skills) | 93 | 基于 HyperFrames 的动态图形 skill:创意指导加制作,做品牌片、动态文字、2D/3D 和程序化视频 | [SAFE](https://agentskillshub.top/skill/imMamdouhaboammar/motion-graphics-skills/) |
 | [sub-level/marketing-videos](https://github.com/sub-level/marketing-videos) | 93 | 用 coding agent 制作视频：Remotion、Claude Code skills 与 AI 素材流程 | [SAFE](https://agentskillshub.top/skill/sub-level/marketing-videos/) |
 | [Phantom-Con-Artist/unparalleled-motion-design](https://github.com/Phantom-Con-Artist/unparalleled-motion-design) | 88 | 让编程 agent（优先 Claude Code）执导动态图形视频而非幻灯片的 skills：真实品牌套件、2D/3D 混合、有效衔接与经核验输出。 | [SAFE](https://agentskillshub.top/skill/Phantom-Con-Artist/unparalleled-motion-design/) |
 | [mografy/mografy](https://github.com/mografy/mografy) | 88 | 用 Claude Code 或 Codex 创建、预览并导出 Canvas 动态图形，本地优先且开源，支持 MP4、Lottie 和 SVGA 导出。 | [SAFE](https://agentskillshub.top/skill/mografy/mografy/) |
@@ -430,7 +424,6 @@ README 写明用这个模型做的项目。
 | [hi-nikola/hand-drawn-explainer-video-nikola](https://github.com/hi-nikola/hand-drawn-explainer-video-nikola) | 539 | 中文手绘知识讲解视频 Codex Skill：逐笔故事、双语义岛、让怪诞小黑动起来与程序动画 | [SAFE](https://agentskillshub.top/skill/hi-nikola/hand-drawn-explainer-video-nikola/) |
 | [chuspeeism/dashi-animationstyle](https://github.com/chuspeeism/dashi-animationstyle) | 532 | 将中文知识口播制作成7种画风的讲解动画（Claude Code skill）：由 Claude 编写 HTML/Canvas 代码逐帧绘制，无需生图模型 | [SAFE](https://agentskillshub.top/skill/chuspeeism/dashi-animationstyle/) |
 | [wshuyi/remotion-video-skill](https://github.com/wshuyi/remotion-video-skill) | 496 | 用 Remotion 框架以编程方式制作视频的 Claude Code Skill | [CAUTION](https://agentskillshub.top/skill/wshuyi/remotion-video-skill/) |
-| [moguzbulbul/blueprint-animation](https://github.com/moguzbulbul/blueprint-animation) | 455 | Claude Design skill：通过蓝图绘图逐步讲解动画化的改版前→改版后 UX 设计，作者 @moguzbulbul。 | [SAFE](https://agentskillshub.top/skill/moguzbulbul/blueprint-animation/) |
 | [shuyicc/MathLens](https://github.com/shuyicc/MathLens) | 361 | 数学题视频讲解 Agent Skill：粘贴一道题，自动完成分析、可视化讲解、配音脚本到 Manim 动画视频 | [SAFE](https://agentskillshub.top/skill/shuyicc/MathLens/) |
 | [iart-ai/explainer-video-skills](https://github.com/iart-ai/explainer-video-skills) | 260 | Claude Code 的讲解视频 skills：编写脚本、分镜并渲染带旁白的讲解视频、年度回顾和动态图解 | [SAFE](https://agentskillshub.top/skill/iart-ai/explainer-video-skills/) |
 | [davidalfasunarna/3d-engineering-video-claude-skills](https://github.com/davidalfasunarna/3d-engineering-video-claude-skills) | 240 | 3个Claude skill与代码套件，用于制作讲解机械与工程原理的竖屏短视频，由Blender代码生成3D剖面，配AI旁白、逐词字幕及与旁白同步的动作。 | [SAFE](https://agentskillshub.top/skill/davidalfasunarna/3d-engineering-video-claude-skills/) |
@@ -453,7 +446,6 @@ README 写明用这个模型做的项目。
 | [vibe-motion/remotion-code-motion-explainer](https://github.com/vibe-motion/remotion-code-motion-explainer) | 52 | 制作连贯、可编辑的 Remotion 讲解视频的 AI Agent skill，作者 Bingo | [SAFE](https://agentskillshub.top/skill/vibe-motion/remotion-code-motion-explainer/) |
 | [BusyBee3333/animated-explainer-skills](https://github.com/BusyBee3333/animated-explainer-skills) | 51 | 把动画讲解视频做成单个 HTML 文件的 Claude Code skills：GSAP 编排模式、重叠检查器、ElevenLabs 配音 | [SAFE](https://agentskillshub.top/skill/BusyBee3333/animated-explainer-skills/) |
 | [iart-ai/map-animation-skills](https://github.com/iart-ai/map-animation-skills) | 44 | 给 AI 编程 agent 的地图动画 skill:绘制路线、缩放定位和数据驱动的地图动画,渲染成视频 | [SAFE](https://agentskillshub.top/skill/iart-ai/map-animation-skills/) |
-| [kamal20122012/paper-explainer](https://github.com/kamal20122012/paper-explainer) | 42 | Claude Code 插件：将任意研究论文转为带旁白的动画解说视频 | [CAUTION](https://agentskillshub.top/skill/kamal20122012/paper-explainer/) |
 | [Agentchengfeng/chengfeng-video-styles](https://github.com/Agentchengfeng/chengfeng-video-styles) | 41 | 成峰出画面：照分镜稿用代码画讲解视频的画面，按配音每个字的时间卡点，逐帧出片、混口播、带字幕；另带 16 种代码视频风格（原 chengfeng-video-styles） | [SAFE](https://agentskillshub.top/skill/Agentchengfeng/chengfeng-video-styles/) |
 | [itwanger/chao-remotion](https://github.com/itwanger/chao-remotion) | 39 | Remotion 的 Vibe Motion skill，把 Markdown 做成动效视频，支持 Claude Code、Codex、Antigravity。 | [SAFE](https://agentskillshub.top/skill/itwanger/chao-remotion/) |
 | [paullabs/espaco-em-codigo](https://github.com/paullabs/espaco-em-codigo) | 39 | 代码化太空与科学视频：Three.js制作3D行星、潮汐和爆炸，支持电影摄影机、配音和逐帧检查。Claude Code插件。专有许可，必须加水印。 | [SAFE](https://agentskillshub.top/skill/paullabs/espaco-em-codigo/) |
@@ -493,9 +485,7 @@ README 写明用这个模型做的项目。
 | [fltman/infofilm](https://github.com/fltman/infofilm) | 13 | Claude Code skill：信息图解说片，1950年代新闻卡片、ElevenLabs旁白、Suno音乐、Gemini图像、Remotion语音同步场景 | [SAFE](https://agentskillshub.top/skill/fltman/infofilm/) |
 | [kakaxi12/vox-director-codex](https://github.com/kakaxi12/vox-director-codex) | 13 | 用 ImageGen、HyperFrames 和 MiniMax 旁白制作 Vox 风格编辑式纸拼贴视频的 Codex skill | [SAFE](https://agentskillshub.top/skill/kakaxi12/vox-director-codex/) |
 | [ryanmhildan/cartoon-3d-shorts](https://github.com/ryanmhildan/cartoon-3d-shorts) | 13 | Claude Code skill：3D 世界中的 2D 卡通角色动画短视频 (Remotion + three.js)，含印尼语旁白、字幕、音乐和 SFX。 | [SAFE](https://agentskillshub.top/skill/ryanmhildan/cartoon-3d-shorts/) |
-| [undsky/doudou-remotion-whiteboard-skill](https://github.com/undsky/doudou-remotion-whiteboard-skill) | 13 | Remotion 通用手绘白板、纸张与草图动效引擎。 | [SAFE](https://agentskillshub.top/skill/undsky/doudou-remotion-whiteboard-skill/) |
 | [AmirMakir/papertalk](https://github.com/AmirMakir/papertalk) | 12 | 输入论文、博客或 X 帖子，生成画面展示旁白内容的解说短视频。Claude Code skill + MCP。 | [SAFE](https://agentskillshub.top/skill/AmirMakir/papertalk/) |
-| [alireza12t/foldline](https://github.com/alireza12t/foldline) | 12 | Mac上用WebCodecs硬件H.264无头Chrome渲染canvas为MP4；Claude Code、Codex、Cursor的MCP；66种lemo-… | [SAFE](https://agentskillshub.top/skill/alireza12t/foldline/) |
 | [erimburak/claude-video-studio](https://github.com/erimburak/claude-video-studio) | 12 | 点击视频中的问题，Claude 修复代码。Claude Code 免费本地工作室。 | [SAFE](https://agentskillshub.top/skill/erimburak/claude-video-studio/) |
 | [AmadeusBio-ai/Molecular_Animation](https://github.com/AmadeusBio-ai/Molecular_Animation) | 11 | 分子蛋白动画：Python流程，PDB/mmCIF、AlphaFold→MP4/WebM；Claude Code+Blender MCP，含热运动与证据等级 | [SAFE](https://agentskillshub.top/skill/AmadeusBio-ai/Molecular_Animation/) |
 | [lewislf/claude-code-video-studio](https://github.com/lewislf/claude-code-video-studio) | 11 | 使用 Claude Code 本地制作的旁白解说视频：OmniVoice、MusicGen、HyperFrames、SDXL | [SAFE](https://agentskillshub.top/skill/lewislf/claude-code-video-studio/) |
@@ -564,7 +554,6 @@ README 写明用这个模型做的项目。
 | [JimLiu/baocut](https://github.com/JimLiu/baocut) | 2.0k | 驱动 BaoCut 应用的开源 agent skill：在 Claude Code、Codex 里完成转写、字幕、翻译和剪辑 | [SAFE](https://agentskillshub.top/skill/JimLiu/baocut/) |
 | [Barty-Bart/motion-graphics](https://github.com/Barty-Bart/motion-graphics) | 1.8k | Claude Code 和 Codex 的动态图形制作技能。 | [SAFE](https://agentskillshub.top/skill/Barty-Bart/motion-graphics/) |
 | [pireel/pireel](https://github.com/pireel/pireel) | 1.6k | Capcut 的开源替代品 ChatCut。任何 AI agent 都可通过 MCP 驱动。 | [SAFE](https://agentskillshub.top/skill/pireel/pireel/) |
-| [Vibha-Ramprakash/claude-video-effects](https://github.com/Vibha-Ramprakash/claude-video-effects) | 1.6k | Claude Code：51个视频特效，输入 /effects orbit；支持面部跟踪和头后图层。Hop Studio/@vibha.in.progress | [SAFE](https://agentskillshub.top/skill/Vibha-Ramprakash/claude-video-effects/) |
 | [kurbaitaev/ghost-editor](https://github.com/kurbaitaev/ghost-editor) | 1.4k | 口播 Reels 的 AI 视频剪辑 skill，基于 HyperFrames：7 种风格、避开人脸的字幕、动效场景，可逆向还原参考剪辑 | [SAFE](https://agentskillshub.top/skill/kurbaitaev/ghost-editor/) |
 | [hetpatel-11/Adobe_Premiere_Pro_MCP](https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP) | 1.1k | Adobe Premiere Pro MCP：通过 MCP 为 Codex、Claude 等客户端提供 AI 驱动的视频剪辑工具 | [SAFE](https://agentskillshub.top/skill/hetpatel-11/Adobe_Premiere_Pro_MCP/) |
 | [AgriciDaniel/claude-shorts](https://github.com/AgriciDaniel/claude-shorts) | 862 | 交互式长视频转短视频的 Claude Code skill：Remotion 渲染动态字幕、AI 片段评分、光标跟踪和音频感知的边界吸附 | [SAFE](https://agentskillshub.top/skill/AgriciDaniel/claude-shorts/) |
@@ -572,8 +561,6 @@ README 写明用这个模型做的项目。
 | [zenstory-ai/video-recap-skills](https://github.com/zenstory-ai/video-recap-skills) | 695 | 用 Claude Code skills 把视频做成中文解说成片，可选一键导出可编辑剪映草稿 | [SAFE](https://agentskillshub.top/skill/zenstory-ai/video-recap-skills/) |
 | [leancoderkavy/premiere-pro-mcp](https://github.com/leancoderkavy/premiere-pro-mcp) | 663 | 独立、本地优先的 Adobe Premiere Pro MCP 服务器，通过本地 CEP 桥接连接 Claude、Codex 或 Cursor | [SAFE](https://agentskillshub.top/skill/leancoderkavy/premiere-pro-mcp/) |
 | [Jaycheng1103/chatgpt-video-editing-skills](https://github.com/Jaycheng1103/chatgpt-video-editing-skills) | 657 | 使用 ChatGPT/Codex 安装 AI 剪辑环境，并按八个步骤完成可验证的短视频剪辑。 | [SAFE](https://agentskillshub.top/skill/Jaycheng1103/chatgpt-video-editing-skills/) |
-| [YeJe-cpu/SeeCut](https://github.com/YeJe-cpu/SeeCut) | 607 | 会自己看成片的 AI 剪辑 skill：数字人或真人口播 → 自动精剪成网感动效短视频，可选导出剪映分层草稿 | [SAFE](https://agentskillshub.top/skill/YeJe-cpu/SeeCut/) |
-| [sakuraoxo-clio/weiyu-vibevideo-skills](https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills) | 558 | 喂鱼的 AI 剪辑 Skills，包含人后大字与圆窗关系图（Claude Code / Codex），个人免费，禁止商用（CC BY-NC-SA 4.0）。 | [SAFE](https://agentskillshub.top/skill/sakuraoxo-clio/weiyu-vibevideo-skills/) |
 | [hassancs91/claude-youtube-editor](https://github.com/hassancs91/claude-youtube-editor) | 417 | 录好口播，其余交给 Claude Code：剪辑、画面、配音、音效、封面和 YouTube 上传 | [SAFE](https://agentskillshub.top/skill/hassancs91/claude-youtube-editor/) |
 | [Melvynx/video-agent-skills](https://github.com/Melvynx/video-agent-skills) | 319 | 免费 Claude Code skills，用于编写脚本、剪辑和发布 Shorts、Reels、TikTok、YouTube 视频，自带渲染引擎，本地运行。 | [SAFE](https://agentskillshub.top/skill/Melvynx/video-agent-skills/) |
 | [erduo1998-cell/erduo-broll-loop-engineering](https://github.com/erduo1998-cell/erduo-broll-loop-engineering) | 261 | SRT 驱动的双后端 B-roll Agent Skill：自动路由 HyperFrames / Remotion，集成 152 张镜头卡 | [SAFE](https://agentskillshub.top/skill/erduo1998-cell/erduo-broll-loop-engineering/) |
@@ -592,7 +579,6 @@ README 写明用这个模型做的项目。
 | [Monet-AI-Editor/Monet](https://github.com/Monet-AI-Editor/Monet) | 118 | 用 Claude Code 或 Codex 剪辑视频、设计图片 | [SAFE](https://agentskillshub.top/skill/Monet-AI-Editor/Monet/) |
 | [JUNKDOGE-JOE/after-effects-mcp](https://github.com/JUNKDOGE-JOE/after-effects-mcp) | 114 | agent 驱动的 After Effects 自动化：MCP 服务器 + CEP 插件，提供 30 个 ae.* 工具 | [SAFE](https://agentskillshub.top/skill/JUNKDOGE-JOE/after-effects-mcp/) |
 | [naomimetzger/cookbook](https://github.com/naomimetzger/cookbook) | 110 | 适用于 Claude Code 和 Codex 的 10 个免费剪辑方案，用于口播视频，每次一个效果：先出静帧，确认后再渲染。 | [SAFE](https://agentskillshub.top/skill/naomimetzger/cookbook/) |
-| [AKMessi/vex](https://github.com/AKMessi/vex) | 103 | 视频剪辑版的 Claude Code | [SAFE](https://agentskillshub.top/skill/AKMessi/vex/) |
 | [whystrohm/shotkit](https://github.com/whystrohm/shotkit) | 103 | 批量交付符合品牌规范的视频，在画板上规划每个镜头、逐帧检查并渲染各种尺寸，适用于 Mac 的 Claude Code 插件与 Canvas。 | [SAFE](https://agentskillshub.top/skill/whystrohm/shotkit/) |
 | [Jadouminou/final-phase-lite](https://github.com/Jadouminou/final-phase-lite) | 101 | 用于 Claude Code 或 OpenCode 视频的免费窗口：观看 AI 工作，无需渲染即可播放，圈出内容并说明修改要求。 | [SAFE](https://agentskillshub.top/skill/Jadouminou/final-phase-lite/) |
 | [soyenriquerocha/video-editor-architect](https://github.com/soyenriquerocha/video-editor-architect) | 88 | 克隆并在Claude Code打开，agent引导训练个人Reels剪辑风格。Claude执导、Remotion渲染，支持macOS/Windows及西/英。 | [CAUTION](https://agentskillshub.top/skill/soyenriquerocha/video-editor-architect/) |
@@ -600,9 +586,7 @@ README 写明用这个模型做的项目。
 | [zhouyuechuan2025-ui/aipacking](https://github.com/zhouyuechuan2025-ui/aipacking) | 76 | aipacking：AI口播视频包装 skill，支持 HyperFrames 分镜、Remotion 动效和预览审核。 | [SAFE](https://agentskillshub.top/skill/zhouyuechuan2025-ui/aipacking/) |
 | [frankShan001/CutVoke](https://github.com/frankShan001/CutVoke) | 75 | Open-source AI video editor with a built-in MCP server: Claude Code, Codex, Cursor or any MCP client edits the same multi-track timeline you do. Loca… | [SAFE](https://agentskillshub.top/skill/frankShan001/CutVoke/) |
 | [pedroxcardoso/maquina-cortes-gta](https://github.com/pedroxcardoso/maquina-cortes-gta) | 55 | Claude Code 的 skill：将长视频剪成多个 GTA 6 Shorts（半屏主播、半屏视频，逐字字幕）。Remotion + whisper.cpp | [SAFE](https://agentskillshub.top/skill/pedroxcardoso/maquina-cortes-gta/) |
-| [hahadu4520/vlog-cut](https://github.com/hahadu4520/vlog-cut) | 47 | 给 Claude Code 用的「按文案剪辑」流水线 | [SAFE](https://agentskillshub.top/skill/hahadu4520/vlog-cut/) |
 | [ops120/video-recap-skills-plus](https://github.com/ops120/video-recap-skills-plus) | 47 | 用 Claude Code skill 把任何视频剪辑成中文解说视频，支持剪映导出 | [CAUTION](https://agentskillshub.top/skill/ops120/video-recap-skills-plus/) |
-| [darrenli6/JJKoubo](https://github.com/darrenli6/JJKoubo) | 42 | JJ 口播：本地优先的视频剪辑 Skills 合集，面向口播、访谈、知识分享等以讲话为主的视频 | [SAFE](https://agentskillshub.top/skill/darrenli6/JJKoubo/) |
 | [Kappaemme-git/codex-video-short-maker-skill](https://github.com/Kappaemme-git/codex-video-short-maker-skill) | 37 |  | [SAFE](https://agentskillshub.top/skill/Kappaemme-git/codex-video-short-maker-skill/) |
 | [skailabinfo/claude-video-harness](https://github.com/skailabinfo/claude-video-harness) | 32 | 在 Claude Code + Remotion 中制作竖屏真人讲解视频：克隆并回答问题，配置视频流程 | [SAFE](https://agentskillshub.top/skill/skailabinfo/claude-video-harness/) |
 | [jasonc00person/claude-video-effects](https://github.com/jasonc00person/claude-video-effects) | 29 | Claude 为你的视频制作 17 种特效。一个免费的 Claude Code skill：将链接粘贴到 Claude Code 并要求添加特效。 | [SAFE](https://agentskillshub.top/skill/jasonc00person/claude-video-effects/) |
@@ -611,7 +595,6 @@ README 写明用这个模型做的项目。
 | [denyakortunov/family-travel-editor](https://github.com/denyakortunov/family-travel-editor) | 22 | 用于整理旅行素材、规划场景并在首选编辑器中修改影片的 AI agent skill。不是独立视频编辑器。 | [SAFE](https://agentskillshub.top/skill/denyakortunov/family-travel-editor/) |
 | [davidbfrogman/davecto-cutroom](https://github.com/davidbfrogman/davecto-cutroom) | 21 | 用 Claude 编辑真人出镜视频：本地编辑器、笔记流程、品牌字幕和动画。适用于 macOS 的 Claude Code 插件。 | [SAFE](https://agentskillshub.top/skill/davidbfrogman/davecto-cutroom/) |
 | [rahlquist/hermes-video-toolchain](https://github.com/rahlquist/hermes-video-toolchain) | 21 | Hermes Agent 的免费开源视频制作流程：OpenScreen 捕获、HyperFrames 制作、无头后处理，整合为一个 skill。 | [CAUTION](https://agentskillshub.top/skill/rahlquist/hermes-video-toolchain/) |
-| [jincheng2026/jc-remotion-skills](https://github.com/jincheng2026/jc-remotion-skills) | 20 | Remotion 口播视频 AI 成片工作流（Codex / Claude Code）：粗剪 + SRT 进，带 MG 包装、音效、母带的成片出 | [SAFE](https://agentskillshub.top/skill/jincheng2026/jc-remotion-skills/) |
 | [nomicsadmin/editor-video-ia](https://github.com/nomicsadmin/editor-video-ia) | 19 | Claude Code 内的视频编辑器：上传视频、剪辑说明和参考素材，获得剪辑好的reels。按语音剪辑，逐词加字幕，在对应词处切换画面，可在Mac上运行。 | [SAFE](https://agentskillshub.top/skill/nomicsadmin/editor-video-ia/) |
 | [onuryildriim/claude-kurgu-atolyesi](https://github.com/onuryildriim/claude-kurgu-atolyesi) | 19 | 用 Claude Code 编程剪辑口播 YouTube 视频：Remotion + FFmpeg，融入品牌风格 | [SAFE](https://agentskillshub.top/skill/onuryildriim/claude-kurgu-atolyesi/) |
 | [d4niel-fr/shdw-video-editor](https://github.com/d4niel-fr/shdw-video-editor) | 18 | 开源编辑器：DaVinci Resolve式时间线，Claude Code/Codex agent用代码处理动效、剪辑调色字幕导出；Windows/macOS | [SAFE](https://agentskillshub.top/skill/d4niel-fr/shdw-video-editor/) |
@@ -620,7 +603,6 @@ README 写明用这个模型做的项目。
 | [ZiadAbdelkarim/beat-synced-edit](https://github.com/ZiadAbdelkarim/beat-synced-edit) | 16 | 自动卡点剪辑：输入歌曲和原始素材，分析节拍、能量和场景后剪出成片，附带 Claude Code skill | [SAFE](https://agentskillshub.top/skill/ZiadAbdelkarim/beat-synced-edit/) |
 | [Denkocut/denkocut](https://github.com/Denkocut/denkocut) | 14 | 面向人类主导内容的 AI 原生视频编辑器，Agent 可在编辑器或 CLI/MCP 剪辑并由人审核，兼容本地模型、Claude Code 和 Codex。 | [*待评级*](https://agentskillshub.top/skill/Denkocut/denkocut/) |
 | [Fagan1024/smart-video-editor](https://github.com/Fagan1024/smart-video-editor) | 14 | 会看画面的 AI 自动剪辑 Skill：先用视觉模型看懂素材再决定剪哪几秒 | [SAFE](https://agentskillshub.top/skill/Fagan1024/smart-video-editor/) |
-| [PoetCoderJun/MotionTalk](https://github.com/PoetCoderJun/MotionTalk) | 13 | 用一个 Agent Skill 把剪好的口播视频做成动态图形视频 | [SAFE](https://agentskillshub.top/skill/PoetCoderJun/MotionTalk/) |
 | [brookejlacey/boring-tools](https://github.com/brookejlacey/boring-tools) | 12 | Agent 驱动的视频编辑，编辑内容就是文本。无需时间线、项目文件或上传。使用 ffmpeg、whisper、python 和 SKILL.md。 | [SAFE](https://agentskillshub.top/skill/brookejlacey/boring-tools/) |
 | [cocolayuan/videoclip-AI-skill](https://github.com/cocolayuan/videoclip-AI-skill) | 12 | 基于 Claude Skill 的视频全自动剪辑工具包 | [SAFE](https://agentskillshub.top/skill/cocolayuan/videoclip-AI-skill/) |
 | [manoswe/OpenVibeCut](https://github.com/manoswe/OpenVibeCut) | 12 | 开源本地优先的 agent 视频编辑器，让 Claude Code、Codex 等编程 agent 用自然语言创建、编辑和导出视频并控制时间线，免费可扩展无水印 | [SAFE](https://agentskillshub.top/skill/manoswe/OpenVibeCut/) |
@@ -702,11 +684,9 @@ README 写明用这个模型做的项目。
 | [V413havai/vaibhav-video-editor](https://github.com/V413havai/vaibhav-video-editor) | 24 | Vaibhav AI Video Editor：Claude Code skill，可完整剪辑视频并制作带 AI 配音的动画短视频（剪辑、字幕、动态图形、转场… | [SAFE](https://agentskillshub.top/skill/V413havai/vaibhav-video-editor/) |
 | [intelligent-iterations/ii-content-engine](https://github.com/intelligent-iterations/ii-content-engine) | 20 | 面向 Claude Code 和 Codex 的内容生成与自动发布引擎，用 Grok 为 TikTok、Instagram、X 生成视频 | [SAFE](https://agentskillshub.top/skill/intelligent-iterations/ii-content-engine/) |
 | [RahmanBuildsAI/ravyn-reel-kit](https://github.com/RahmanBuildsAI/ravyn-reel-kit) | 19 | 用 Claude Code 制作短视频脚本、剪辑、字幕、封面并发布。ravyn、5 个 skill、11 种风格及示例。不可转售。 | [SAFE](https://agentskillshub.top/skill/RahmanBuildsAI/ravyn-reel-kit/) |
-| [iamajmeena/pro-motion-editor-skill](https://github.com/iamajmeena/pro-motion-editor-skill) | 19 | Pro-Motion Editor：用于宣传片、短视频、YouTube视频和动态图形的Claude Code skill（单镜头、镜头运动、3D倾斜、玻璃UI） | [SAFE](https://agentskillshub.top/skill/iamajmeena/pro-motion-editor-skill/) |
 | [isaachang/motion-video-workflow](https://github.com/isaachang/motion-video-workflow) | 17 | 配音转为逐帧代码渲染的口播动效片，支持 Claude Code、Codex Skill、9:16、16:9、60fps 和封面 | [SAFE](https://agentskillshub.top/skill/isaachang/motion-video-workflow/) |
 | [yuwenbin121/book-video-production-skill](https://github.com/yuwenbin121/book-video-production-skill) | 17 | 制作基于事实的竖屏图书视频的 Codex skill | [SAFE](https://agentskillshub.top/skill/yuwenbin121/book-video-production-skill/) |
 | [generalizingai/shadowcast](https://github.com/generalizingai/shadowcast) | 16 | 粘贴 YouTube 频道链接，生成同格式的原创频道并自动制作、排期。Claude Code 插件。 | [SAFE](https://agentskillshub.top/skill/generalizingai/shadowcast/) |
-| [Samin12/samin-reel-engine-plugin](https://github.com/Samin12/samin-reel-engine-plugin) | 15 | 模块化 Codex 插件，制作有来源依据的 Reels：调研、脚本、真实 B-roll、快速剪辑、质量审查和赠品活动交接 | [SAFE](https://agentskillshub.top/skill/Samin12/samin-reel-engine-plugin/) |
 | [adriiita/vertical-video-editing-skill](https://github.com/adriiita/vertical-video-editing-skill) | 15 | Claude skill：用 HyperFrames 把脚本和口播素材做成 9:16 竖屏短视频，含剪辑、运镜、动态图形和音效 | [SAFE](https://agentskillshub.top/skill/adriiita/vertical-video-editing-skill/) |
 | [wendymardigian-prog/Editor-IA-Pro](https://github.com/wendymardigian-prog/Editor-IA-Pro) | 15 | 基于 Remotion 和 Claude Code 构建的 AI 视频编辑器 | [SAFE](https://agentskillshub.top/skill/wendymardigian-prog/Editor-IA-Pro/) |
 | [JosuaZxz/ricks-clip-skill](https://github.com/JosuaZxz/ricks-clip-skill) | 14 | 9:16动画短片Agent skill与Blender+Remotion混合管线：Fish Audio TTS、Whisper同步、-15 LUFS DSP音频 | [SAFE](https://agentskillshub.top/skill/JosuaZxz/ricks-clip-skill/) |
@@ -851,7 +831,6 @@ README 写明用这个模型做的项目。
 | [ythx-101/live-panel-skill](https://github.com/ythx-101/live-panel-skill) | 889 | 配置驱动的动画架构图：用一个 JSON 文件生成终端风格循环图或动态浅色信息图，输出 H.264 mp4、实时网页或 Claude Code 风格 skill… | [SAFE](https://agentskillshub.top/skill/ythx-101/live-panel-skill/) |
 | [deenukhan/animation-styles](https://github.com/deenukhan/animation-styles) | 434 | 39种用Remotion代码绘制的动画风格，作为Claude Code skill。每种含一部5秒茶饮短片，可用自己的故事重述。 | [SAFE](https://agentskillshub.top/skill/deenukhan/animation-styles/) |
 | [lazypay/Archscribe](https://github.com/lazypay/Archscribe) | 401 | 手绘深色背景架构与流程动画图，输出可编辑的 .excalidraw、PNG 和动态 GIF。Codex/Claude skill。 | [SAFE](https://agentskillshub.top/skill/lazypay/Archscribe/) |
-| [YIAN6557/eian-riso-broll](https://github.com/YIAN6557/eian-riso-broll) | 380 | 面向口播视频的 Risograph 风格信息动画 skill：逐字稿 → 1080×1920 竖屏 MP4 | [SAFE](https://agentskillshub.top/skill/YIAN6557/eian-riso-broll/) |
 | [MegaTroll222/VOX-COLLAGE-BROLL](https://github.com/MegaTroll222/VOX-COLLAGE-BROLL) | 345 | 把一句口播变成纸拼贴讲解视频的 Claude Code skill，gbro-collage-broll 的英文改编版 | [SAFE](https://agentskillshub.top/skill/MegaTroll222/VOX-COLLAGE-BROLL/) |
 | [HRuiCcc/RuiC-motion-reel](https://github.com/HRuiCcc/RuiC-motion-reel) | 211 | 用代码生成 15 秒动态图形成片的 agent skill:自研渲染引擎,不用外部美术素材和 AE,15 种风格 | [SAFE](https://agentskillshub.top/skill/HRuiCcc/RuiC-motion-reel/) |
 | [Liamrjohnston/remotion-motion-graphics-skill](https://github.com/Liamrjohnston/remotion-motion-graphics-skill) | 202 | 用于 AI 视频工作流的 Remotion 动态图形 skills，可用于生产 | [SAFE](https://agentskillshub.top/skill/Liamrjohnston/remotion-motion-graphics-skill/) |
@@ -888,7 +867,6 @@ README 写明用这个模型做的项目。
 | [kunguma-vishnu/reanimate](https://github.com/kunguma-vishnu/reanimate) | 8 | Claude Code skill：提供 MP4、录屏、GIF 或动效链接，用 HyperFrames (HTML + GSAP) 重建并逐帧对比渲染。 | [SAFE](https://agentskillshub.top/skill/kunguma-vishnu/reanimate/) |
 | [YanKaFei/ascii-h3-director](https://github.com/YanKaFei/ascii-h3-director) | 6 | MiniMax H3 的 ASCII/动态排版导演，支持确定性预览和接缝检查续接。DSH 插件 + 可移植 Agent Skill。 | [SAFE](https://agentskillshub.top/skill/YanKaFei/ascii-h3-director/) |
 | [lcspaiva87/claude-svg-animation-skill](https://github.com/lcspaiva87/claude-svg-animation-skill) | 6 | Claude skill：以 24 种视觉风格制作矢量 SVG 视频场景动画，提供关键帧 JSON 格式、验证器和预览播放器。 | [SAFE](https://agentskillshub.top/skill/lcspaiva87/claude-svg-animation-skill/) |
-| [antropos17/chatgpt-gif-cinema](https://github.com/antropos17/chatgpt-gif-cinema) | 4 | 将 GPT 生成的 GIF 制作成短片。用于审片、重拍场景和导出 MP4 的 Codex 与 Claude Code skill，含无需密钥演示。 | [SAFE](https://agentskillshub.top/skill/antropos17/chatgpt-gif-cinema/) |
 
 <a id="type-craft"></a>
 ## 📝 剧本与学习
@@ -941,7 +919,6 @@ README 写明用这个模型做的项目。
 | [TheMarco/claude-music-video](https://github.com/TheMarco/claude-music-video) | 15 | Claude Code 插件：根据歌曲制作音乐视频，分析节拍网格，使用素材或自有片段，可通过视频 MCP 添加 AI 片段，并用 GPU 合成器叠加视频设计元… | [SAFE](https://agentskillshub.top/skill/TheMarco/claude-music-video/) |
 | [10291124jcjc-dotcom/guiji-marble-video](https://github.com/10291124jcjc-dotcom/guiji-marble-video) | 14 | 用于在 Blender 中制作音乐同步 3D 弹珠视频的 Codex Skill | [SAFE](https://agentskillshub.top/skill/10291124jcjc-dotcom/guiji-marble-video/) |
 | [chenqianshinian/music-mv-studio](https://github.com/chenqianshinian/music-mv-studio) | 13 | MV 制作 skill：用歌曲和歌词生成竖版MV，含导演方法、七首长片管线、像素级质检和41条踩坑清单 | [SAFE](https://agentskillshub.top/skill/chenqianshinian/music-mv-studio/) |
-| [tioprtma/yo-motion-lyric-skill](https://github.com/tioprtma/yo-motion-lyric-skill) | 11 | 用 Remotion 从任意音频创建 60fps UI 驱动动效歌词视频的 Agent Skill，支持 Claude Code、Codex、Cursor 等 | [SAFE](https://agentskillshub.top/skill/tioprtma/yo-motion-lyric-skill/) |
 | [abdullohazis/inimotion-lyrics](https://github.com/abdullohazis/inimotion-lyrics) | 9 | 多世界 Found Lyrics 1080x1920 60fps Remotion 动态排版引擎与通用 AI Agent Skill | [SAFE](https://agentskillshub.top/skill/abdullohazis/inimotion-lyrics/) |
 | [latent-variable/deep-learning-birthday](https://github.com/latent-variable/deep-learning-birthday) | 9 | 为 AlexNet 14 岁生日做的孔版印刷风音乐视频,用本地开源模型和 Claude 完成 | [SAFE](https://agentskillshub.top/skill/latent-variable/deep-learning-birthday/) |
 | [neelnanda-io/dont-go-quiet-on-me](https://github.com/neelnanda-io/dont-go-quiet-on-me) | 9 | 《别对我沉默》：一首歌曲及用代码手绘的音乐视频，讲述 mech interp 的历史，使用 Claude Opus 5.5 和 Suno v6 制作 | [SAFE](https://agentskillshub.top/skill/neelnanda-io/dont-go-quiet-on-me/) |
