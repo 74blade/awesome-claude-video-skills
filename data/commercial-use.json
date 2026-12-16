@@ -1,0 +1,7022 @@
+[
+ {
+  "repo": "heygen-com/hyperframes",
+  "stars": 108204,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "OpenMontageInc/OpenMontage",
+  "stars": 88981,
+  "kind": "general",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "hypit-ai/hypit",
+  "stars": 33045,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "yellow",
+  "note": "Modified Apache-2.0: your own organization may use it commercially; a commercial licence is needed to offer it to third parties as a multi-tenant service.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "nexu-io/openmotion",
+  "stars": 20073,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "remotion-dev/skills",
+  "stars": 9544,
+  "kind": "general",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "bangtutorial/bang-motion",
+  "stars": 3799,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "NarratorAI-Studio/narrator-ai-cli-skill",
+  "stars": 3499,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iart-ai/motion-skills",
+  "stars": 3217,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "digitalsamba/agent-video-toolkit",
+  "stars": 3047,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "vibe-motion/skills",
+  "stars": 2854,
+  "kind": "general",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "voyager-so/vork",
+  "stars": 2680,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "\"Preview License\", all rights reserved: not an open licence; do not use commercially without permission.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "JDhruv14/line-art-animation",
+  "stars": 1691,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "GTAI-1/flow-mcp",
+  "stars": 1442,
+  "kind": "general",
+  "license": "ISC",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "maobao-ai/banana3-25d-parallax",
+  "stars": 1316,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "zhenbai123/GPT-code-video-skills",
+  "stars": 1001,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "blotato/contentskills",
+  "stars": 846,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "staryone/motlab",
+  "stars": 806,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Moessif/code-video-showcase",
+  "stars": 640,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "zahT3/china",
+  "stars": 610,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "actionow-ai/vvv",
+  "stars": 593,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mileson/chaojifeng-video-design",
+  "stars": 585,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "0xS4N4TG/kinetograph",
+  "stars": 583,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "squall01337/mixamo-llm-mocap",
+  "stars": 496,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "JuneYaooo/capsule-cinema",
+  "stars": 474,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "codepawl/creator-generalist",
+  "stars": 438,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kangarooking/director-skills",
+  "stars": 380,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "FavioVazquez/showtime",
+  "stars": 357,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "iart-ai/motion-design-skills",
+  "stars": 338,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "wish-motion/skills",
+  "stars": 267,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Hype-yolo/claude-motion-skill",
+  "stars": 176,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "michaelrubloff/splat-walkthrough",
+  "stars": 169,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "video-db/skills",
+  "stars": 163,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "YKLovePython/halfsize",
+  "stars": 161,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "killkli/minimax-h3-colab-skill",
+  "stars": 142,
+  "kind": "general",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "leodavincs/kalem",
+  "stars": 131,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jhartquist/claude-remotion-kickstart",
+  "stars": 125,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "qualixar/brief2mp4",
+  "stars": 124,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "8533502-dev/deepseek-opus-motion-skill",
+  "stars": 111,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "MakeMyClip/editor",
+  "stars": 108,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "SerenaMugua/news-documentary-video-skill",
+  "stars": 107,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "OrenFang/orencut",
+  "stars": 104,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "WoYun520/codefilm-studio",
+  "stars": 88,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "Apache-2.0 text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kjagsadvisors/keeran.ai",
+  "stars": 86,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "LordVayron/video-factory",
+  "stars": 81,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "motalim-ai/motion-starter-kit",
+  "stars": 78,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "satyaxbt/reel-skills",
+  "stars": 78,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "dev-isaacmello/extreme-motion-design",
+  "stars": 77,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "Changroro/code-video",
+  "stars": 71,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Viprasol-Tech/claude-video-editing-skills",
+  "stars": 62,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "WhiteTowerAI/cut-as-code",
+  "stars": 62,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ZLHad/OpenVideoHarness",
+  "stars": 57,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "autoip/dreamfab",
+  "stars": 55,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "JJenglert1/remotion-claude-video",
+  "stars": 53,
+  "kind": "general",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mylxsw/cinematic-video-skill",
+  "stars": 52,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "STARDUSTLC666/dsh-remotion",
+  "stars": 51,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Johnson-Jia/video-clipforge",
+  "stars": 49,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "erduo1998-cell/vidmuse-video-creator",
+  "stars": 49,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "bungrahman/muse-video-skills",
+  "stars": 46,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "edotheDev/claude-video-kit",
+  "stars": 41,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Neelshah1810/Claude-Video-Skills",
+  "stars": 38,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "PHANTOMTONYT/motion-design-skills",
+  "stars": 35,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iart-ai/data-animation-skills",
+  "stars": 35,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "GordenSun/react-bits-video",
+  "stars": 33,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "hildlabs/openrig-studio",
+  "stars": 33,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "bbylw/hyperframes-cn",
+  "stars": 31,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "cumalibilgic/cinematic-3d-video",
+  "stars": 30,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iamaanahmad/agents-video-editing-skills",
+  "stars": 28,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "smwbev/framewright",
+  "stars": 28,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "RajaskaJanuardani/motion-craft",
+  "stars": 27,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "vawe-hq/vawe",
+  "stars": 26,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "67lisalinale-netizen/Video-Skills",
+  "stars": 24,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "unknown",
+  "dep_warning": false
+ },
+ {
+  "repo": "abhinavshrivastava950/Montara",
+  "stars": 23,
+  "kind": "general",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mackswendhell/motion-code",
+  "stars": 23,
+  "kind": "general",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kmilo93sd/agent-video-editor",
+  "stars": 22,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Aaryan-Kapoor/video-production-skill",
+  "stars": 21,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ghostfeed-ai/skills",
+  "stars": 20,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "magichourhq/skills",
+  "stars": 20,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mostafaibrahem847-sudo/motion-skill",
+  "stars": 19,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "crawfordxx/xiaoma-studio",
+  "stars": 18,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "doublesq97-ui/su-card-to-video",
+  "stars": 18,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "gloweaseco-leo/hyperdirector",
+  "stars": 18,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "daiyixiang666/hat9-motion",
+  "stars": 15,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "reelstyles/reelstyles-free",
+  "stars": 15,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "tmakersas/revid-skills",
+  "stars": 15,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Kimeur/motion-launch-videos",
+  "stars": 14,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Rudywizz/rudywizz-motion",
+  "stars": 14,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "yubraaj11/ffmpeg-mcp",
+  "stars": 14,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "argus-metis/hermes-video-editing",
+  "stars": 13,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "jdjf39/video-creator-skills",
+  "stars": 12,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iart-ai/text-message-video-skills",
+  "stars": 11,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "chrisopal/narrated-video-studio",
+  "stars": 10,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "davidcervinka/vibe-editing",
+  "stars": 10,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "molkex/mcp-flow-google",
+  "stars": 10,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "resemble-ai/remotion-resemble-skill",
+  "stars": 10,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AnmolChandiok/claude-after-effects-skill",
+  "stars": 9,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "FenomanSKY/Gainmotion",
+  "stars": 9,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Source-available \"Non-Resale\" licence: reading and personal use only; check the text before any paid work.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "Hmzbo/animation-skills",
+  "stars": 9,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "Shugar86/vids-studio",
+  "stars": 9,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "VasiniDevi/motion-skills",
+  "stars": 9,
+  "kind": "general",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "chenyuxiaojin/cyxj-remotion-starter",
+  "stars": 9,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "diko0071/remotion-video-skills",
+  "stars": 9,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "riponcm/CharAI",
+  "stars": 9,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Octonove/invokard-studio",
+  "stars": 8,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "aisnote/kairoframe",
+  "stars": 8,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT for the scripts and documents; read the file for the other parts.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "oxygenframe/oxframe-sdk",
+  "stars": 8,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "patraxo/ltx2-vidgen-skill",
+  "stars": 8,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "shaderera/shaderera",
+  "stars": 8,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "synchronicity-labs/skills",
+  "stars": 8,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "vibe-motion/remotion-starter",
+  "stars": 8,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Safiullah-Rahu/claude-video-skills",
+  "stars": 7,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "hraness/slopcamera",
+  "stars": 7,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "liaojianquan9-source/ljq-broll-video-generator",
+  "stars": 7,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "superyhee/hypr-video-skills",
+  "stars": 7,
+  "kind": "general",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "yihui-dev/skillry-skills",
+  "stars": 7,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "DbgKinggg/plotbeat",
+  "stars": 6,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Liamrjohnston/shotlist",
+  "stars": 6,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kirasvg/cutctl",
+  "stars": 6,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "wzslr321/fixtape",
+  "stars": 6,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "WanessaCelys/claude-google-flow",
+  "stars": 5,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "aiwalakapil/awk-studio",
+  "stars": 5,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "aminghaseminia/blender-animation-skill",
+  "stars": 5,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "cmak34/claude-remotion-skill",
+  "stars": 5,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "fahmid-juboraj/reelforge",
+  "stars": 5,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "github774/claude-video-studio",
+  "stars": 5,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "inematds/hyperframes-student-kit",
+  "stars": 5,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "make-pictures/make-pictures-studio",
+  "stars": 5,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "sb-dev/video-production-skills",
+  "stars": 5,
+  "kind": "general",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "siegerts/skill-canvas-video",
+  "stars": 5,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "wzwailr/creating-explainer-videos-skill",
+  "stars": 5,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "huaxialucaicaizi/opus5.5-video-skills-",
+  "stars": 1,
+  "kind": "general",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "zenitlab/video-as-code",
+  "stars": 1,
+  "kind": "general",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "feitangyuan/onetake",
+  "stars": 5219,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "PolyForm Noncommercial: free for non-commercial use only.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "Tejashmakwana/motionmaxxing",
+  "stars": 2273,
+  "kind": "promo",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "echris6/motion-video-kit",
+  "stars": 1527,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "charlie947/motion-graphics-skills",
+  "stars": 1042,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "op7418/guizang-product-video-skill",
+  "stars": 1012,
+  "kind": "promo",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "howseen-ai/claude-motion-design",
+  "stars": 964,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "AbubakrChan/product-launch-motion",
+  "stars": 623,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "talsiach/take-one",
+  "stars": 558,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Kianzzz/xilo-opus-video",
+  "stars": 491,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "geekjourneyx/hyperframes-motion-director",
+  "stars": 489,
+  "kind": "promo",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Jane-xiaoer/paper-collage-ad-codex",
+  "stars": 429,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "aaitor/skill-video-studio",
+  "stars": 417,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "tugrawork-creator/saas-motion-kit",
+  "stars": 352,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it). README also names a restricted dependency.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "Sunwood-ai-labs/hyperframes-motion-reel-skill",
+  "stars": 234,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kingselyjoe/video-shotcraft-dsh",
+  "stars": 230,
+  "kind": "promo",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "maobao-ai/banana3-3d-poster",
+  "stars": 204,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Finderchangchang/promo-video-skill",
+  "stars": 202,
+  "kind": "promo",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "bestagentkits/motion-video-skill",
+  "stars": 179,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "remi-kailli/blender-procedural-animation-skill",
+  "stars": 171,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "gnawbit/tabretake",
+  "stars": 158,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "gmpetrov/agent-screenplay",
+  "stars": 149,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kangarooking/promo-creator-skills",
+  "stars": 131,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "leosssvip-dot/remotion-ad-video-skill",
+  "stars": 112,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Avijit07x/cursorcam",
+  "stars": 106,
+  "kind": "promo",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "useapi/muse-api",
+  "stars": 100,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "noamdorr/saas-product-demo-video",
+  "stars": 97,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Mort1d/motion-graphics-skills",
+  "stars": 94,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "imMamdouhaboammar/motion-graphics-skills",
+  "stars": 93,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Proprietary, all rights reserved.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "sub-level/marketing-videos",
+  "stars": 93,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Phantom-Con-Artist/unparalleled-motion-design",
+  "stars": 88,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mografy/mografy",
+  "stars": 88,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "krisyangdev/motionboard",
+  "stars": 84,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "revfactory/showreel",
+  "stars": 83,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "rjmahesh/ui-redline-walkthrough",
+  "stars": 68,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "soyenriquerocha/motion-architect",
+  "stars": 64,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "openclips/skills",
+  "stars": 62,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "norahe0304-art/30x-video",
+  "stars": 61,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "axtonliu/video-illustrator",
+  "stars": 55,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "muchuanhung/make-demo-video",
+  "stars": 55,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "trunghaiy/appshot",
+  "stars": 55,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Zane-0x5a/remotion-director",
+  "stars": 52,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "byungjunjang/motion-graphic-video",
+  "stars": 49,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "new-xp/ultrademo",
+  "stars": 49,
+  "kind": "promo",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "BayramAnnakov/remotion-video-director",
+  "stars": 47,
+  "kind": "promo",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "every-app/video-skills",
+  "stars": 47,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "acooldora/launch-video-skills",
+  "stars": 43,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "mattivilola/brag-codex",
+  "stars": 43,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "crimeacs/product-demo-director",
+  "stars": 39,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "SallyRS/video-director",
+  "stars": 37,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "dlazy-ai/ai-product-video",
+  "stars": 36,
+  "kind": "promo",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "OrrrGE/autoRecording",
+  "stars": 35,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "luvio-arlan/hometown-arc-film",
+  "stars": 35,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "memex-lab/product-launch-video-skill",
+  "stars": 33,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Arman-Luthra/aftr",
+  "stars": 30,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "brewed-ops/KapeCut",
+  "stars": 30,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iart-ai/ad-video-skills",
+  "stars": 30,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "gorkem-bwl/onboarding-video-generator",
+  "stars": 29,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "soundza/soundkit",
+  "stars": 28,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "IskakovDamir/apple-motion",
+  "stars": 27,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "timscheuerai/launch-video-kit",
+  "stars": 25,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "51bodila/chatgpt-launch-video",
+  "stars": 24,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "derrickgong87/demo-video-creation-skill",
+  "stars": 24,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "cblain100-prog/motion-design-claude-code",
+  "stars": 23,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AmazingAng/ccvideo",
+  "stars": 22,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "huypham85/app-3d-video-skill",
+  "stars": 22,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iart-ai/ecommerce-video-skills",
+  "stars": 22,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "chacha95/demo-video-creator",
+  "stars": 21,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mad-helpers/motion-harness",
+  "stars": 21,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AmirSbss/spotlight",
+  "stars": 20,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "welingtondesosa/video-motion",
+  "stars": 20,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "JohnChow90/video-shotcraft",
+  "stars": 19,
+  "kind": "promo",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kiki-lgtm-dot/cinematic-product-promo-skill",
+  "stars": 19,
+  "kind": "promo",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "renthelautomations/app-launch-video",
+  "stars": 19,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "subbieworld/launch-film-skill",
+  "stars": 19,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mrieck/demoday-claude-plugin",
+  "stars": 18,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "smit-vanani/claude-promo-video",
+  "stars": 18,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "syklayou-glitch/video-shotcraft",
+  "stars": 18,
+  "kind": "promo",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "y-wi/horizon-montage-generic",
+  "stars": 18,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Fardeen26/launch-video-kit",
+  "stars": 17,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jammaru/launch-video-craft",
+  "stars": 17,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "suntay44/motionable",
+  "stars": 16,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "xwen111/kinetic-product-commercial",
+  "stars": 16,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "opus-pro/opusclip-video-tools",
+  "stars": 15,
+  "kind": "promo",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "DisturbedMediaGroup/claude-animation-skill",
+  "stars": 14,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "precious112/demo-director",
+  "stars": 14,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "muayadjamal/flow-video-recorder",
+  "stars": 13,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "rocksstarcode/hyperframes-video-polish",
+  "stars": 12,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "xsourabhsharma/remotion-marketing-video-skill",
+  "stars": 12,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "2boysfromtown/hyperframes-motion",
+  "stars": 11,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AlexAnsart/demo-studio",
+  "stars": 11,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "GoRenku/studio",
+  "stars": 11,
+  "kind": "promo",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Karnaf0katom/taskfilm",
+  "stars": 11,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "designeraashish/skills",
+  "stars": 11,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "muhammad-hassan-ahmad/scriptreel",
+  "stars": 11,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "david-d2c2/motion-promo-reels",
+  "stars": 10,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "djovanovski/framed",
+  "stars": 10,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kenimo49/opencut-mcp",
+  "stars": 10,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "lumian2015/opus-5-5-video-templates",
+  "stars": 10,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AmirS2411/agentcut",
+  "stars": 9,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "holy-templar/static-to-video-ad",
+  "stars": 9,
+  "kind": "promo",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "murathany7/reel-studio",
+  "stars": 9,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ocepkejepintu-droid/claude-launch",
+  "stars": 9,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "surajshetty3416/demo-video-skill",
+  "stars": 9,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Abm32/runsight",
+  "stars": 8,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Anshgrover23/product-demo-playbook",
+  "stars": 8,
+  "kind": "promo",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "basakozsoy/video-edit-shaders",
+  "stars": 8,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "dauletbekalim/motion-ui-videos",
+  "stars": 8,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "erickirmer17-lgtm/motion-director",
+  "stars": 8,
+  "kind": "promo",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "hamen/app-promo-reel",
+  "stars": 8,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "haxzie/genmotion",
+  "stars": 8,
+  "kind": "promo",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "patryk-penczek/ship-video",
+  "stars": 8,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "vaddisrinivas/framecraft",
+  "stars": 8,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ChenShuo2004/cs-shotcraft-skill",
+  "stars": 7,
+  "kind": "promo",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "TurkiHassan/arabic-launch-video",
+  "stars": 7,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "hub-ki/video-generation",
+  "stars": 7,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "isaaclins/demo-video-skill",
+  "stars": 7,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "munvard/video-skill",
+  "stars": 7,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "anirdeepm/product-demo-video",
+  "stars": 6,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "echoD886/dramacanvas-ai-filmmaking-mcp",
+  "stars": 6,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "farming-labs/product-film-skill",
+  "stars": 6,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iamredmh/rushes",
+  "stars": 6,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jpooksy/remotion-claude-template",
+  "stars": 6,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "10291124jcjc-dotcom/motion-reel",
+  "stars": 5,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "4waiz/kanban-motion",
+  "stars": 5,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Ding200602/video-shotcraft",
+  "stars": 5,
+  "kind": "promo",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "EVEDensity/Density-video",
+  "stars": 5,
+  "kind": "promo",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Teseife/diffusion-studio-codex",
+  "stars": 5,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "YahyaLendani/motionbrief-claude-skills",
+  "stars": 5,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "gehtalexey/claude-video-studio",
+  "stars": 5,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "leeguooooo/motion-use",
+  "stars": 5,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "samuelstroschein/opus-video-generator",
+  "stars": 5,
+  "kind": "promo",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "thedes13/pixel-brand-video",
+  "stars": 5,
+  "kind": "promo",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Alisa0808/vox-director",
+  "stars": 3634,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "doorlessai/explainer-video",
+  "stars": 2522,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "HeyChengC/vibe-knowledge-film",
+  "stars": 2004,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Moh4696/cinematic-skill",
+  "stars": 1975,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "vincentsch/explainroo",
+  "stars": 1674,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "HeyChengC/wallstreet-explainer",
+  "stars": 1565,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "adithya-s-k/manim_skill",
+  "stars": 1449,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "GTKottman/mortiflix-oss",
+  "stars": 721,
+  "kind": "explainer",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "hi-nikola/hand-drawn-explainer-video-nikola",
+  "stars": 539,
+  "kind": "explainer",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "chuspeeism/dashi-animationstyle",
+  "stars": 532,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "wshuyi/remotion-video-skill",
+  "stars": 496,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "moguzbulbul/blueprint-animation",
+  "stars": 455,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "shuyicc/MathLens",
+  "stars": 361,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "iart-ai/explainer-video-skills",
+  "stars": 260,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "davidalfasunarna/3d-engineering-video-claude-skills",
+  "stars": 240,
+  "kind": "explainer",
+  "license": "GPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (GPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "EH-bitcoin/true-story-video",
+  "stars": 191,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Anil-matcha/zack-d-films-ai-video-generator",
+  "stars": 186,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "haiderfarooq3/khan-explainer",
+  "stars": 178,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "derek-zhuolin/motion-skill",
+  "stars": 144,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "GODGOD126/opus-5-5-86-styles-in-motion",
+  "stars": 134,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "runesleo/claude-video-kit",
+  "stars": 131,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "sunxiayi/make-blender-education-video-skill",
+  "stars": 89,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "holy-templar/vox-animated-ad-mcp",
+  "stars": 86,
+  "kind": "explainer",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "znyupup/knowledge-explainer-skill",
+  "stars": 82,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "howoneai/xiaolin-explainer-packaging",
+  "stars": 79,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "syydaniel/kazi",
+  "stars": 77,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AmitSubhash/3brown1blue",
+  "stars": 71,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "threerocks/sweety-statechart-video",
+  "stars": 71,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "SunandBean/paper2video",
+  "stars": 65,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "SpeedPainterOrg/explainer-video",
+  "stars": 63,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kineticvideo/kinetic-skill",
+  "stars": 58,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "vibe-motion/remotion-code-motion-explainer",
+  "stars": 52,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "BusyBee3333/animated-explainer-skills",
+  "stars": 51,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iart-ai/map-animation-skills",
+  "stars": 44,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kamal20122012/paper-explainer",
+  "stars": 42,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "caution",
+  "dep_warning": true
+ },
+ {
+  "repo": "Agentchengfeng/chengfeng-video-styles",
+  "stars": 41,
+  "kind": "explainer",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "itwanger/chao-remotion",
+  "stars": 39,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "paullabs/espaco-em-codigo",
+  "stars": 39,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "yellow",
+  "note": "Custom licence: you may monetize and sell your videos, but a channel watermark is mandatory on the frames.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "dy-hashiqi/VibeDS-skill",
+  "stars": 37,
+  "kind": "explainer",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "santmun/video-vox",
+  "stars": 36,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Bruce-7/douyin-science-video",
+  "stars": 35,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Mr-funny/hbg-douyin-code-explainer-video",
+  "stars": 34,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ahmdd4vd/MotionCraft",
+  "stars": 34,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "vakovalskii/nd-video-studio",
+  "stars": 34,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Matteoikarieth96/whiteboard-video-skill",
+  "stars": 31,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "prakhar2603/collage-skill",
+  "stars": 30,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "indieshade/video-director-workflow",
+  "stars": 29,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "124zhe/xigua-msvideo-skill",
+  "stars": 28,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "reedodev/explainer-studio",
+  "stars": 27,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Mng-dev-ai/explainer-video",
+  "stars": 26,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Phantomlau3674/voxstylehub-steven",
+  "stars": 26,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "aijiduonadegou/Paper-Cut",
+  "stars": 26,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "gnipbao/vibe-zhishi",
+  "stars": 26,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "liuliu-66-create/ll-video-edit",
+  "stars": 26,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Lunamos/paper2video",
+  "stars": 25,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "syydaniel/juzu",
+  "stars": 25,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "generalizingai/claude-animated-documentary-skill",
+  "stars": 23,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jaredcassoutt/vox-editorial",
+  "stars": 22,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "chenjun198711/book-video-generator",
+  "stars": 21,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "cclank/lanshu-html2video-skill",
+  "stars": 20,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Bajanpunkw/reverse-engineer-video",
+  "stars": 19,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "chenyuxiaojin/cyxj-hyperframes",
+  "stars": 19,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "feicaiclub/knowledge-easy",
+  "stars": 19,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "sanskarprajapati/parallax-doc",
+  "stars": 17,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Anil-matcha/vox-ai-motion-graphics-generator",
+  "stars": 16,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "itwanger/one-minute-remotion",
+  "stars": 16,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "rocketmandrey/stickman-director",
+  "stars": 16,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "gquthier/autonomous-sop-video",
+  "stars": 14,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "manoletre/explainer-video",
+  "stars": 14,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mathruffian-dot/claude-motion-explainer-images",
+  "stars": 14,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Science-Prof-Robot/recursive-math-animator",
+  "stars": 13,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "fltman/infofilm",
+  "stars": 13,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kakaxi12/vox-director-codex",
+  "stars": 13,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ryanmhildan/cartoon-3d-shorts",
+  "stars": 13,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "undsky/doudou-remotion-whiteboard-skill",
+  "stars": 13,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AmirMakir/papertalk",
+  "stars": 12,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "alireza12t/foldline",
+  "stars": 12,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "erimburak/claude-video-studio",
+  "stars": 12,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AmadeusBio-ai/Molecular_Animation",
+  "stars": 11,
+  "kind": "explainer",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "lewislf/claude-code-video-studio",
+  "stars": 11,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "sepi2p/research-explainer-skill",
+  "stars": 11,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "caution",
+  "dep_warning": true
+ },
+ {
+  "repo": "aliangSSS/aliang-knowledge-video",
+  "stars": 10,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "crawfordxx/paper-cut-video-skill",
+  "stars": 10,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jdrurka/explainer-skill",
+  "stars": 10,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mathruffian-dot/claude-motion-explainer-video",
+  "stars": 10,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ssrajadh/paperview",
+  "stars": 10,
+  "kind": "explainer",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "addsumtech/topic-to-video",
+  "stars": 9,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "sukai213/bilibili-ai-video",
+  "stars": 9,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "0x68616F4C/auto-popsci",
+  "stars": 8,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Tao-of-Sailing/rea-video-free",
+  "stars": 8,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "beriki770-ship-it/code-animations",
+  "stars": 8,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "coding-ax/docvideoer",
+  "stars": 8,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "cymcymcymcym/notes-to-video",
+  "stars": 8,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Acorn2/frame-loom",
+  "stars": 7,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Ali-Aria/aria-animator",
+  "stars": 7,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "OnurGumus/codebase-video",
+  "stars": 7,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "isabellagreco1997/script-to-video",
+  "stars": 7,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "itwanger/vibe-science",
+  "stars": 7,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jinjin1/scenewright",
+  "stars": 7,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jjietay/clayducation",
+  "stars": 7,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "maxeffortyt/style-from-one-video",
+  "stars": 7,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "pjecuacion/script-to-video-skill",
+  "stars": 7,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "tmoody1973/pasteup",
+  "stars": 7,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Nealsun1993/talk-workbench",
+  "stars": 6,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "SalimLouDev/whats-the-difference-shorts-skill",
+  "stars": 6,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "arthurkatcher/explainer-video",
+  "stars": 6,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "bassimeledath/manimate",
+  "stars": 6,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "centraltowerlabs/diagram-tour",
+  "stars": 6,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ekomen77/erko-ai-video-engine",
+  "stars": 6,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "hdduytran/one-studio-skill",
+  "stars": 6,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "malachi-user/whiteboard-video",
+  "stars": 6,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "maszam31/cartoon-3d-shorts",
+  "stars": 6,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "omnieditxstudio-IT/antigravity-animation-skill",
+  "stars": 6,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "per-simmons/vox-explainer-skill",
+  "stars": 6,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AlbertPine/vibe-knowledge-video-director",
+  "stars": 5,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Marwanenoudouar10/motion-explainer",
+  "stars": 5,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "aldisansss/creative-aldi-stickman-animation",
+  "stars": 5,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "yellow",
+  "note": "Custom licence: commercial use and monetizing videos allowed; no reselling or redistributing the software.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "blen-labs/explainer-video",
+  "stars": 5,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "rosasynthesiz/claude-animation-studio",
+  "stars": 5,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "seeyouintokyo/science-video-skill",
+  "stars": 5,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "steseven/vibe-make",
+  "stars": 5,
+  "kind": "explainer",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "tjxj/z-motion-video",
+  "stars": 5,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "unknown",
+  "dep_warning": false
+ },
+ {
+  "repo": "z1fex/3D-Cartoon-Style-Animation-Claude-Skill",
+  "stars": 5,
+  "kind": "explainer",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "RohanRatwani/explainer-video-opus-5.5",
+  "stars": 2,
+  "kind": "explainer",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "EverMind-AI/Raven",
+  "stars": 6443,
+  "kind": "explainer",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "FireRedTeam/FireRed-OpenStoryline",
+  "stars": 3830,
+  "kind": "editing",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "0xsline/OpenChatCut",
+  "stars": 3649,
+  "kind": "editing",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Agentchengfeng/chengfeng-videocut-skills",
+  "stars": 3329,
+  "kind": "editing",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "JimLiu/baocut",
+  "stars": 1993,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "yellow",
+  "note": "Community licence: making and selling videos is allowed (ads, monetized videos, client work); selling the tool or offering it as a service to others needs a written licence.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "Barty-Bart/motion-graphics",
+  "stars": 1837,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "pireel/pireel",
+  "stars": 1581,
+  "kind": "editing",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Vibha-Ramprakash/claude-video-effects",
+  "stars": 1566,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "PolyForm Noncommercial: strictly non-commercial, no reselling.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "kurbaitaev/ghost-editor",
+  "stars": 1405,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "hetpatel-11/Adobe_Premiere_Pro_MCP",
+  "stars": 1063,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AgriciDaniel/claude-shorts",
+  "stars": 862,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "cartesiancs/cartcut",
+  "stars": 845,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "zenstory-ai/video-recap-skills",
+  "stars": 695,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "leancoderkavy/premiere-pro-mcp",
+  "stars": 663,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Jaycheng1103/chatgpt-video-editing-skills",
+  "stars": 657,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "YeJe-cpu/SeeCut",
+  "stars": 607,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
+  "stars": 558,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "hassancs91/claude-youtube-editor",
+  "stars": 417,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Melvynx/video-agent-skills",
+  "stars": 319,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "erduo1998-cell/erduo-broll-loop-engineering",
+  "stars": 261,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mrpaidsocial/mrpaidsocial-video-editor-agent",
+  "stars": 235,
+  "kind": "editing",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Cassette-Editor/oh-my-cassette",
+  "stars": 214,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "znyupup/ai-video-editing-skill",
+  "stars": 207,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Xiangyu-CAS/rea-capcut",
+  "stars": 205,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "0xpratzyy/subtle",
+  "stars": 186,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Fangx-AI/fangxin-cut-skill",
+  "stars": 184,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "yellow",
+  "note": "Code AGPL-3.0-or-later, docs CC BY-SA 4.0 (copyleft).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "alisadiq-ai/favstash-ai-video-editing-skills",
+  "stars": 184,
+  "kind": "editing",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "artemnovitckii/claude-editing-skills",
+  "stars": 160,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ayushozha/AdobePremiereProMCP",
+  "stars": 157,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "naive-kun/naive-video-skill",
+  "stars": 138,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "RoverEva/eva-video-style",
+  "stars": 133,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "louisedesadeleer/cut-video",
+  "stars": 129,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Monet-AI-Editor/Monet",
+  "stars": 118,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "JUNKDOGE-JOE/after-effects-mcp",
+  "stars": 114,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "naomimetzger/cookbook",
+  "stars": 110,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "yellow",
+  "note": "You may use the recipes for videos that earn money; you may not redistribute or sell them.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AKMessi/vex",
+  "stars": 103,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "whystrohm/shotkit",
+  "stars": 103,
+  "kind": "editing",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Jadouminou/final-phase-lite",
+  "stars": 101,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "soyenriquerocha/video-editor-architect",
+  "stars": 88,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "AISEO-VirtualabDigital/mcp-video-editor",
+  "stars": 85,
+  "kind": "editing",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "zhouyuechuan2025-ui/aipacking",
+  "stars": 76,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "frankShan001/CutVoke",
+  "stars": 75,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "pedroxcardoso/maquina-cortes-gta",
+  "stars": 55,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "hahadu4520/vlog-cut",
+  "stars": 47,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "ops120/video-recap-skills-plus",
+  "stars": 47,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "darrenli6/JJKoubo",
+  "stars": 42,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "Kappaemme-git/codex-video-short-maker-skill",
+  "stars": 37,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "skailabinfo/claude-video-harness",
+  "stars": 32,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jasonc00person/claude-video-effects",
+  "stars": 29,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jasonlee-breadcrumb/motion-reel",
+  "stars": 25,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "rtadewald/agent-video-editor",
+  "stars": 25,
+  "kind": "editing",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "denyakortunov/family-travel-editor",
+  "stars": 22,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "davidbfrogman/davecto-cutroom",
+  "stars": 21,
+  "kind": "editing",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "rahlquist/hermes-video-toolchain",
+  "stars": 21,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "jincheng2026/jc-remotion-skills",
+  "stars": 20,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "nomicsadmin/editor-video-ia",
+  "stars": 19,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "onuryildriim/claude-kurgu-atolyesi",
+  "stars": 19,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "d4niel-fr/shdw-video-editor",
+  "stars": 18,
+  "kind": "editing",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "griffinwooldridge/talking-head-editor",
+  "stars": 17,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kajisho5/remotion-ffmpeg-skill",
+  "stars": 17,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ZiadAbdelkarim/beat-synced-edit",
+  "stars": 16,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Denkocut/denkocut",
+  "stars": 14,
+  "kind": "editing",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "unknown",
+  "dep_warning": false
+ },
+ {
+  "repo": "Fagan1024/smart-video-editor",
+  "stars": 14,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "PoetCoderJun/MotionTalk",
+  "stars": 13,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "brookejlacey/boring-tools",
+  "stars": 12,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "cocolayuan/videoclip-AI-skill",
+  "stars": 12,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "manoswe/OpenVibeCut",
+  "stars": 12,
+  "kind": "editing",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "qingyunAGI/qingyun-cine-skill",
+  "stars": 12,
+  "kind": "editing",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "yerinsabraham/video-edit-skill",
+  "stars": 12,
+  "kind": "editing",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ctskool/claude-edit",
+  "stars": 11,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "HibaBenzahra/HibAi-Editing-Studio",
+  "stars": 10,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "grey",
+  "note": "Custom \"all rights reserved\" licence; no redistribution. Read it or ask the author before commercial work.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ekanshvcpkg/VBASE",
+  "stars": 9,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "vincentventalon/claude-code-video-editing-skill",
+  "stars": 8,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Mocdew/ai-clipper",
+  "stars": 6,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "unknown",
+  "dep_warning": false
+ },
+ {
+  "repo": "hahadu4520/newcut-video-clipping-skill",
+  "stars": 6,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jackjls/jtxvideo-skill",
+  "stars": 6,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "OpenOrbitLabs/Vedit",
+  "stars": 5,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "UgurKeskekci/claude-video-kit",
+  "stars": 5,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kyleherbel/Longplay",
+  "stars": 5,
+  "kind": "editing",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mrsanguo/animated-video-workflow",
+  "stars": 5,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "q250111061-ops/nlsy77-video-dedup-skill",
+  "stars": 5,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "shasshhaank/ClipIt",
+  "stars": 5,
+  "kind": "editing",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "doorlessai/stickman-video-director",
+  "stars": 12115,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "artemnovitckii/claude-animation-skills",
+  "stars": 2969,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "PopostAI/popost",
+  "stars": 2486,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "yellow",
+  "note": "Custom licence: own use is allowed; selling or sublicensing Popost or derivatives needs a commercial licence.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "adunext/adu-motion-video",
+  "stars": 1258,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "lumtekvn/lumreels",
+  "stars": 869,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "fendouai/ViralForge",
+  "stars": 585,
+  "kind": "shorts",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "hassancs91/claude-faceless-shorts-creator",
+  "stars": 452,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Yuuhann1999/agent-storyboard",
+  "stars": 412,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "soyenriquerocha/editor-pro-max",
+  "stars": 327,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "0xS4N4TG/papercut-explainer",
+  "stars": 312,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mattypark/Motion-graphics-skill",
+  "stars": 304,
+  "kind": "shorts",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Cuongyd196/remotion-cuongit-template",
+  "stars": 275,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "openclaw-easy/ViralMint",
+  "stars": 235,
+  "kind": "shorts",
+  "license": "AGPL-3.0",
+  "tier": "yellow",
+  "note": "Copyleft (AGPL-3.0): you may use it and sell the videos you make; if you modify it, or offer it to others over a network, you must publish your source.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "haiderfarooq3/paper-reel",
+  "stars": 170,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Chamanrajragu/purffle-shorts",
+  "stars": 151,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "SpaceZephyr/map-motion",
+  "stars": 146,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "pddamq/ReelFlow",
+  "stars": 132,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "Apache-2.0 text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "pycodebr/heditor",
+  "stars": 126,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jaxxchen003/book-video-factory",
+  "stars": 114,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "luispablovillasenor-afk/shorts-animados-claude",
+  "stars": 106,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "HeyChengC/bighead-collage",
+  "stars": 103,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "BetaVersionHQ/beta-version-toon-studio",
+  "stars": 101,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "gitroomhq/postiz-content-skills",
+  "stars": 98,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "enraidev/lyricsenrai",
+  "stars": 94,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ymybxx/SoloMCN",
+  "stars": 83,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Maartenlouis/remotion-ads",
+  "stars": 76,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "threeaus/creator-style-kit",
+  "stars": 64,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "liangdabiao/story-handdrawn-video",
+  "stars": 58,
+  "kind": "shorts",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "pyang5166/gbro-collage-info",
+  "stars": 58,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "SyedBahjat/claude-stickman-shorts",
+  "stars": 57,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Phucanh-MRT/mrtkeyword",
+  "stars": 54,
+  "kind": "shorts",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iart-ai/tiktok-video-skills",
+  "stars": 53,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "aaksa/facecammaxxing",
+  "stars": 50,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Matteoikarieth96/cartoon-shorts-skill",
+  "stars": 42,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "klsoen/opus-js-animations",
+  "stars": 42,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "yammaku/typewriter-video",
+  "stars": 42,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "grey",
+  "note": "No licence file found.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "playlikemen/roblox-reels-skill",
+  "stars": 41,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "TryWorld2026/paper-algorithm",
+  "stars": 35,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "social-media-skills/remotion-shorts-skill",
+  "stars": 34,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ghost1412/shorts-generator",
+  "stars": 33,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Dancan254/shenghua",
+  "stars": 32,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "ww-w-ai/super-video-agent",
+  "stars": 32,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "yellow",
+  "note": "Custom \"Super Video Agent License 1.0\": films you make may be sold and monetized; read the terms for the plugin itself.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "artemiimillier/skill-multik",
+  "stars": 31,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "MuhammadaliMS/pixel-studio",
+  "stars": 25,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ouerf-man/kinetic-editorial-skill",
+  "stars": 25,
+  "kind": "shorts",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "TheNoumanDev/zero-dollar-studio",
+  "stars": 24,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "V413havai/vaibhav-video-editor",
+  "stars": 24,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "intelligent-iterations/ii-content-engine",
+  "stars": 20,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "RahmanBuildsAI/ravyn-reel-kit",
+  "stars": 19,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "grey",
+  "note": "Custom \"Reel Kit License 1.0\" with third-party parts; read it before commercial work.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iamajmeena/pro-motion-editor-skill",
+  "stars": 19,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "isaachang/motion-video-workflow",
+  "stars": 17,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "yuwenbin121/book-video-production-skill",
+  "stars": 17,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "generalizingai/shadowcast",
+  "stars": 16,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Samin12/samin-reel-engine-plugin",
+  "stars": 15,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "All rights reserved; the repository is public but gives no commercial grant.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "adriiita/vertical-video-editing-skill",
+  "stars": 15,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "wendymardigian-prog/Editor-IA-Pro",
+  "stars": 15,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "JosuaZxz/ricks-clip-skill",
+  "stars": 14,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "miguelcotrinaia/claude-skills-shorts-animados",
+  "stars": 14,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "enraidev/antigravity-animation-skills",
+  "stars": 13,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "XuHo-IT/Content-Agent-Kit",
+  "stars": 12,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mcdenil-skills/AutoMontage-Agent",
+  "stars": 12,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "beatra-ai/viral-video-remake-skill",
+  "stars": 11,
+  "kind": "shorts",
+  "license": "MIT-0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "dan2756/ReelForge",
+  "stars": 11,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ninestonelee/youtube-shorts-factory",
+  "stars": 11,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "rafiimanggala/paper-collage-skill",
+  "stars": 11,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AskEditor/video-skills",
+  "stars": 10,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "DeaglePC/ai-video-workflow-skills",
+  "stars": 10,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kvrancic/cutroom",
+  "stars": 10,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "suiyang-meta/sui-motion-graphic-reel",
+  "stars": 10,
+  "kind": "shorts",
+  "license": "CC-BY-4.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Dryxio/effects-skill",
+  "stars": 9,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "adunext/3d-motion-video",
+  "stars": 9,
+  "kind": "shorts",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "artemiimillier/cartoon-skill",
+  "stars": 9,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "yigitozbahar/reels-motion-kit",
+  "stars": 9,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "zoglmk/codex-video-pipeline",
+  "stars": 9,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "inematds/skill-video-plan-editor",
+  "stars": 8,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jabbarlee/open-papertrail",
+  "stars": 8,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "liangdabiao/wechat-article-remotion",
+  "stars": 8,
+  "kind": "shorts",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "riffkit/skill",
+  "stars": 8,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "dovudhusan/viral-hook-reels-skill",
+  "stars": 7,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Abhinav-murugan1/Aria",
+  "stars": 6,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "celticmatheus/claude-motion-graphics-v3",
+  "stars": 6,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mahamsultana/polycast",
+  "stars": 6,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "marketcalls/story-telling",
+  "stars": 6,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "mikelix/gstack-tutorial-5-agi-race-v2",
+  "stars": 6,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "neurolena1/video-effects-pack",
+  "stars": 6,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "rkstory1/shortcast",
+  "stars": 6,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "xdis/opus-video-studio",
+  "stars": 6,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AIBiz-Automatyzacje/maszynka-do-shortsow",
+  "stars": 5,
+  "kind": "shorts",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Ahsuu27488/edit-recreator",
+  "stars": 5,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "YagYk/gemini-animation-skills",
+  "stars": 5,
+  "kind": "shorts",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "aituberapp/ai-video-skill",
+  "stars": 5,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "cclank/lanshu-sticker-presenter-video",
+  "stars": 5,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "clipugc/ClipUGC-CLI",
+  "stars": 5,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "icytear-svg/podcast-to-video",
+  "stars": 5,
+  "kind": "shorts",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ozguryrr-design/map-shorts",
+  "stars": 5,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "sravinp-art/Repo2Reels",
+  "stars": 5,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "srvjha/reel-animated-explainer",
+  "stars": 5,
+  "kind": "shorts",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "cclank/lanshu-create-ai-presenter-video",
+  "stars": 3134,
+  "kind": "avatar",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "heygen-com/skills",
+  "stars": 605,
+  "kind": "avatar",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Upload-Post/avatar-mix",
+  "stars": 142,
+  "kind": "avatar",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Kanvis-chen/kanvis-video",
+  "stars": 64,
+  "kind": "avatar",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "0xMomo-NGClubs/ai-digital-human",
+  "stars": 45,
+  "kind": "avatar",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "GTAI-1/vids-mcp",
+  "stars": 35,
+  "kind": "avatar",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AgriciDaniel/lipnardo",
+  "stars": 26,
+  "kind": "avatar",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "zlong6943-commits/football-prediction-avatar-video",
+  "stars": 9,
+  "kind": "avatar",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "beatra-ai/talking-avatar-video-skill",
+  "stars": 8,
+  "kind": "avatar",
+  "license": "MIT-0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "xinyiqin/X2V-AI-Images-Videos-skill",
+  "stars": 8,
+  "kind": "avatar",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "puntorigen/avatar-skills",
+  "stars": 7,
+  "kind": "avatar",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "lemomo-ai/lemo-opuscar",
+  "stars": 30274,
+  "kind": "story",
+  "license": "NOASSERTION",
+  "tier": "grey",
+  "note": "Mixed licences by file (REUSE): docs are CC BY-NC; check which part you use.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "alchaincyf/huashu-art-motion",
+  "stars": 8798,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "JohnHeibel/ClaudeAnimationBase",
+  "stars": 3692,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "gnipbao/story-to-handdrawn-video",
+  "stars": 2625,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ffroliva/gflow-cli",
+  "stars": 2332,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "edenfunf/reelmimic",
+  "stars": 2073,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "JamesDimachkie/make-the-film",
+  "stars": 892,
+  "kind": "story",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Lanqiao-Luca/ai-video-marker",
+  "stars": 704,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "tuzhechen2005/opus-video-skills",
+  "stars": 648,
+  "kind": "story",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "lemomo-ai/lemo-animi",
+  "stars": 619,
+  "kind": "story",
+  "license": "NOASSERTION",
+  "tier": "grey",
+  "note": "Mixed licences by file (REUSE): parts are CC BY-NC; check which part you use.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "kelano86/what-if-animation",
+  "stars": 476,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "mromidev/claude-blender-skills",
+  "stars": 388,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "sevenevesai/riso-windowseat",
+  "stars": 331,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "liyue-aigc/xianxia-cinematic-video-director",
+  "stars": 285,
+  "kind": "story",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "buildwithhanif/claude-animation-skill",
+  "stars": 217,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "unclejobs-ai/motion-video-skill",
+  "stars": 188,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "JimLiu/taohuayuan",
+  "stars": 186,
+  "kind": "story",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ChrisHKAI/ChrisHKAI-Video",
+  "stars": 177,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "thuann-vn/claude-3d-animated-shorts",
+  "stars": 171,
+  "kind": "story",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Mr-funny/hbg-life-simulation",
+  "stars": 154,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kodlaciz/yumurta-stili",
+  "stars": 125,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "krishnagoswami52/stickman-skill",
+  "stars": 113,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "WinkLore/cartoon-shorts-kit",
+  "stars": 112,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iart-ai/javascript-animation-skills",
+  "stars": 100,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "yoruuuchan/create-blender-story-video",
+  "stars": 97,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "deenukhan/stick-figure-shorts",
+  "stars": 74,
+  "kind": "story",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "hsynozdamar-byte/cinecode-studio",
+  "stars": 56,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "BetaVersionHQ/beta-version-blox-studio",
+  "stars": 55,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "deenukhan/story-animator",
+  "stars": 54,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Licence is permissive, but the README names a restricted dependency (see \"Third-party terms\").",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "zakariaf/cinecode",
+  "stars": 45,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kelano86/style-short",
+  "stars": 44,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "liangdabiao/story-handdrawn-remotion",
+  "stars": 41,
+  "kind": "story",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AllenAI2014/remotion-guofeng-starter",
+  "stars": 38,
+  "kind": "story",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AsadMoulviDev/reel-video",
+  "stars": 32,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "manfye/blender-film-making",
+  "stars": 31,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "i-afaqrashid/claude-animation-studio",
+  "stars": 27,
+  "kind": "story",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "garycaogan/gary-pixel-diary",
+  "stars": 26,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "yenceesanjeev/2d-character-sketch",
+  "stars": 25,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "29Sandesh/antigravity-animated-shorts",
+  "stars": 24,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "codewithsiddique-04/3d-video-studio",
+  "stars": 18,
+  "kind": "story",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "LetMeHappyCode/auto-video-agent",
+  "stars": 13,
+  "kind": "story",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "taylorzhou16/video-gen",
+  "stars": 9,
+  "kind": "story",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "BaselAshraf81/celshorts",
+  "stars": 8,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "huynhcongdac/story-video-skill",
+  "stars": 8,
+  "kind": "story",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "caijiu01/lulu-meme-video",
+  "stars": 5,
+  "kind": "story",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "diffusionstudio/lottie",
+  "stars": 5918,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "alexgreensh/anidoodle",
+  "stars": 3216,
+  "kind": "motion",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "nolangz/pixel2motion",
+  "stars": 2805,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "WoYun520/gif-factory",
+  "stars": 2226,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "pyang5166/gbro-collage-broll",
+  "stars": 2158,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "cclank/lanshu-animated-architecture-diagram",
+  "stars": 1079,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ythx-101/live-panel-skill",
+  "stars": 889,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "deenukhan/animation-styles",
+  "stars": 434,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "lazypay/Archscribe",
+  "stars": 401,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "YIAN6557/eian-riso-broll",
+  "stars": 380,
+  "kind": "motion",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Custom \"Personal Non-Commercial\" licence.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "MegaTroll222/VOX-COLLAGE-BROLL",
+  "stars": 345,
+  "kind": "motion",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "HRuiCcc/RuiC-motion-reel",
+  "stars": 211,
+  "kind": "motion",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Liamrjohnston/remotion-motion-graphics-skill",
+  "stars": 202,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "jasonc00person/claude-copy-style",
+  "stars": 200,
+  "kind": "motion",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kelvinkn17/skills",
+  "stars": 139,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "aedev-tools/adobe-agent-skills",
+  "stars": 123,
+  "kind": "motion",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "lisamsung/agent-meme-forge",
+  "stars": 98,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Felpborges/claude-video",
+  "stars": 83,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "fantuan-lab/animated-sticker-studio",
+  "stars": 80,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "dillydog580/animate-roblox-characters",
+  "stars": 78,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ishu86/after-effects-mcp",
+  "stars": 62,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "hughminhphan/motion-kit",
+  "stars": 58,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iart-ai/kinetic-typography-skills",
+  "stars": 57,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kasfulk/effectcraft-motion-skills",
+  "stars": 53,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Felpborges/motion-3d-por-referencia",
+  "stars": 41,
+  "kind": "motion",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "AgriciDaniel/claude-gif",
+  "stars": 39,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "awesome-skills/manim-skill",
+  "stars": 31,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "liuhaisi2026212-maker/motion-palette-15",
+  "stars": 27,
+  "kind": "motion",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "toufuim/personal-ip-brand-intro-skill",
+  "stars": 20,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "zhenwusw/orca-motion-skill",
+  "stars": 18,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "fernandokaraka/remotion-motion-graphics-skill",
+  "stars": 16,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "sudadom/arabic-motion-graphics-skill",
+  "stars": 16,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "liuliu-66-create/ll-video-motion",
+  "stars": 14,
+  "kind": "motion",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "hubeiqiao/og-video-preview",
+  "stars": 12,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "acelera-agency/html-animation",
+  "stars": 11,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "iart-ai/youtube-video-skills",
+  "stars": 10,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kelano86/desktop-kit",
+  "stars": 10,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "rock3r/cav",
+  "stars": 10,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "CJ10110425/logo-intro",
+  "stars": 9,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "codie1982/chorono-editor",
+  "stars": 9,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Tu-Zhenzhao/pocketworld",
+  "stars": 8,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Universaljojo/html-to-mp4",
+  "stars": 8,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "hacimertgokhan/geomotion",
+  "stars": 8,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "kunguma-vishnu/reanimate",
+  "stars": 8,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "YanKaFei/ascii-h3-director",
+  "stars": 6,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "lcspaiva87/claude-svg-animation-skill",
+  "stars": 6,
+  "kind": "motion",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "antropos17/chatgpt-gif-cinema",
+  "stars": 4,
+  "kind": "motion",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "\"Source-available evaluation licence\": evaluation only.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "jtydhr88/screenwriting-skills",
+  "stars": 2355,
+  "kind": "craft",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "eternityspring/reelbench-skills",
+  "stars": 1288,
+  "kind": "craft",
+  "license": "Apache-2.0",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "gnipbao/minimax-h3-video-reverse-skill",
+  "stars": 363,
+  "kind": "craft",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "wyuzhi/qisi-video-remix",
+  "stars": 205,
+  "kind": "craft",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "adityaarsharma/youtube-marketing-skills",
+  "stars": 106,
+  "kind": "craft",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "wocha-xiaoli/video-shot-analysis-feishu",
+  "stars": 53,
+  "kind": "craft",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "liuliu-66-create/ll-video-decomposer",
+  "stars": 27,
+  "kind": "craft",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "chenmisss/laoxu-video-script",
+  "stars": 18,
+  "kind": "craft",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "sharon-laicc/viral-video-decomposer",
+  "stars": 16,
+  "kind": "craft",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "erduo1998-cell/video-script-builder",
+  "stars": 15,
+  "kind": "craft",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "JohnHeibel/PDoomVideo",
+  "stars": 3112,
+  "kind": "music",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "EGSECDA/vocaloid-style-mv-pipeline",
+  "stars": 354,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Joker-chichi/claude-mv-skill",
+  "stars": 304,
+  "kind": "music",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "10291124jcjc-dotcom/ancient-rap-battle",
+  "stars": 269,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "Rain-dust/paper-vinyl",
+  "stars": 163,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "lintsinghua/paint-mv-skills",
+  "stars": 113,
+  "kind": "music",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "MIT text (GitHub could not detect it).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "ledbetterljoshua/functional-emotions-video",
+  "stars": 84,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "SyanChen7/dancing-notes",
+  "stars": 48,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "archerzjp-dev/lyric-mv-kit",
+  "stars": 48,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "IdkwhatImD0ing/claude-music-videos",
+  "stars": 24,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "022512db-netizen/rhythm-dancer-video",
+  "stars": 20,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "TheMarco/claude-music-video",
+  "stars": 15,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "10291124jcjc-dotcom/guiji-marble-video",
+  "stars": 14,
+  "kind": "music",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "chenqianshinian/music-mv-studio",
+  "stars": 13,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "tioprtma/yo-motion-lyric-skill",
+  "stars": 11,
+  "kind": "music",
+  "license": "NOASSERTION",
+  "tier": "red",
+  "note": "Non-commercial licence (CC BY-NC or PolyForm Noncommercial).",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "abdullohazis/inimotion-lyrics",
+  "stars": 9,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "latent-variable/deep-learning-birthday",
+  "stars": 9,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "Code is MIT; the artwork is CC BY-SA 4.0 with credit. README also names a restricted dependency.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "neelnanda-io/dont-go-quiet-on-me",
+  "stars": 9,
+  "kind": "music",
+  "license": "NOASSERTION",
+  "tier": "green",
+  "note": "Code is MIT; the song, lyrics and music video are all rights reserved (not for reuse).",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "10291124jcjc-dotcom/xp-desktop-mv",
+  "stars": 8,
+  "kind": "music",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "caution",
+  "dep_warning": false
+ },
+ {
+  "repo": "BuzyOwl/song-video-director",
+  "stars": 8,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "bishpls/animation-pipeline",
+  "stars": 8,
+  "kind": "music",
+  "license": null,
+  "tier": "grey",
+  "note": "No licence: all rights reserved by default. Ask the author before commercial use.",
+  "security_grade": "safe",
+  "dep_warning": true
+ },
+ {
+  "repo": "BusyBee3333/viral-video-edit-skills",
+  "stars": 5,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ },
+ {
+  "repo": "famfamfam/code-cartoon",
+  "stars": 5,
+  "kind": "music",
+  "license": "MIT",
+  "tier": "green",
+  "note": "",
+  "security_grade": "safe",
+  "dep_warning": false
+ }
+]
